@@ -7,3 +7,8 @@ Generic functions and types are specialized at compile time, giving zero runtime
 ## Traits & Trait Bounds
 
 Traits define shared behavior. Bound generics with `T: Display + Clone` or `where` clauses for readability.
+
+## Static vs Dynamic Dispatch
+
+- **Static (`impl Trait` / `<T: Trait>`):** Inlined, fastest, homogeneous collections.
+- **Dynamic (`Box<dyn Trait>` / `&dyn Trait`):** Vtable lookup, heterogeneous collections, smaller code size.
