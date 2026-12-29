@@ -32,3 +32,13 @@ References must always remain valid (no dangling pointers).
 ## Slices
 
 Slices (`&str`, `&[T]`) are fat pointers `(ptr, len)` that borrow a contiguous view without allocating.
+
+## Lifetimes
+
+Lifetimes (`'a`) relate how long references remain valid relative to one another. They do **not** change how long data lives — they describe relationships for the compiler:
+
+```rust
+fn longest<'a>(a: &'a str, b: &'a str) -> &'a str {
+    if a.len() >= b.len() { a } else { b }
+}
+```
