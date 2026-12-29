@@ -23,3 +23,7 @@ Rust has no `null`. Use `Option<T>` (`Some(T)` / `None`) with combinators like `
 ## Exhaustive match
 
 `match` forces every possible variant to be handled, preventing forgotten edge cases during refactors.
+
+## if let, while let & let else
+
+Use `if let` when matching one variant, `while let` for loops over `Option`, and `let ... else` for concise early returns.
