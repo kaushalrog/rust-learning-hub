@@ -38,3 +38,10 @@ Iterators, closures, generics, and `async`/`await` compile down to tight machine
 - Databases, storage engines, and distributed systems
 - Embedded firmware and OS components
 - WebAssembly modules and native extensions for Python/Node.js
+
+## When NOT to Use Rust
+
+- Quick throwaway scripts where Python/bash is faster to write
+- Rapid CRUD prototypes where team velocity beats latency
+- Data science/ML notebooks where Python ecosystems dominate
+- Projects where the team lacks time to climb the initial borrow-checker curve
