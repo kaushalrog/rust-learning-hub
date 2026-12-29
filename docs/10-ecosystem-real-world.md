@@ -11,3 +11,7 @@
 ## Serialization & Data
 
 `serde`, `serde_json`, `toml`, `csv`, `sqlx` (compile-time checked SQL).
+
+## Parallelism & Performance
+
+`rayon` (data parallelism), `crossbeam` (channels & lock-free structures), `parking_lot` (fast mutexes).
