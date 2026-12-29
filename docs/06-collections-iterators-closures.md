@@ -7,3 +7,9 @@
 ## HashMap & BTreeMap
 
 Use `HashMap` for O(1) average lookup and `BTreeMap` when sorted key iteration or range queries matter. Learn the `.entry(k).or_insert(...)` API.
+
+## Closures: Fn, FnMut, FnOnce
+
+- `Fn`: borrows environment immutably
+- `FnMut`: borrows environment mutably
+- `FnOnce`: consumes captured values (can be called once)
