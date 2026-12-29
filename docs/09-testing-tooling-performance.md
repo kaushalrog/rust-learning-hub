@@ -11,3 +11,7 @@ Run `cargo fmt --check` and `cargo clippy --all-targets -- -D warnings` in CI.
 ## Benchmarking & Profiling
 
 Use `criterion` for microbenchmarks, `cargo flamegraph` for CPU hotspots, and `std::hint::black_box` to avoid dead-code elimination.
+
+## Memory & UB Checking
+
+Run `cargo +nightly miri test` on unsafe code to catch undefined behavior and aliasing violations.
