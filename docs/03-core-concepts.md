@@ -20,3 +20,11 @@ Bindings are immutable by default. Use `mut` for in-place mutation, or re-declar
 ## Move vs Copy
 
 Stack-only trivially copyable types (`i32`, `bool`, `f64`, `char`) implement `Copy`. Heap-owning types (`String`, `Vec<T>`) **move** by default; use `.clone()` only when an explicit deep copy is needed.
+
+## Borrowing Rules
+
+At any point in a scope, you may have **either**:
+- Any number of immutable references (`&T`), **or**
+- Exactly one mutable reference (`&mut T`).
+
+References must always remain valid (no dangling pointers).
