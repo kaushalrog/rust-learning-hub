@@ -19,3 +19,7 @@ enum Event {
 ## Option<T> Instead of Null
 
 Rust has no `null`. Use `Option<T>` (`Some(T)` / `None`) with combinators like `.map()`, `.and_then()`, `.unwrap_or_default()`, and `?`.
+
+## Exhaustive match
+
+`match` forces every possible variant to be handled, preventing forgotten edge cases during refactors.
