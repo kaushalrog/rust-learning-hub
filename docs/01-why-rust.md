@@ -12,3 +12,7 @@ Languages historically forced a choice:
 - **Garbage-collected (Java, Go, Python, JS):** Safe memory management, but unpredictable GC pauses and higher memory overhead.
 
 Rust uses **ownership + borrowing + RAII** checked at compile time: zero GC pauses, deterministic `Drop`, minimal memory footprint.
+
+## Zero-Cost Abstractions
+
+Iterators, closures, generics, and `async`/`await` compile down to tight machine code (monomorphization + inlining) that matches hand-written loops.
