@@ -21,3 +21,7 @@ rustup component add clippy rustfmt rust-analyzer
 | `cargo clippy` | Lint for idiomatic Rust |
 | `cargo fmt` | Auto-format with `rustfmt` |
 | `cargo doc --open` | Build and open local API docs |
+
+## Project Layout
+
+Standard layout separates library logic (`src/lib.rs`) from thin binary entry points (`src/main.rs`), integration tests (`tests/`), benchmarks (`benches/`), and runnable demos (`examples/`).
