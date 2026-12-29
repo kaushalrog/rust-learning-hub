@@ -15,3 +15,7 @@ Interior mutability checked at runtime (`RefCell`) or copy-based (`Cell`) for si
 ## Cow<'a, T>
 
 Clone-on-Write avoids allocating when borrowing suffices, cloning only on mutation.
+
+## Unsafe Rust
+
+`unsafe` unlocks 5 superpowers (raw pointers, calling unsafe fns/FFI, mutable statics, unsafe traits, unions). Always wrap `unsafe` in a minimal safe API with `// SAFETY:` comments.
