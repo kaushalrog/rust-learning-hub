@@ -15,3 +15,7 @@ enum Event {
     Closed,
 }
 ```
+
+## Option<T> Instead of Null
+
+Rust has no `null`. Use `Option<T>` (`Some(T)` / `None`) with combinators like `.map()`, `.and_then()`, `.unwrap_or_default()`, and `?`.
