@@ -20,3 +20,7 @@ Combine atomic reference counting (`Arc`) with mutual exclusion (`Mutex` or `RwL
 ## async/await & Tokio
 
 Async tasks multiplex thousands of I/O-bound operations on a few OS threads. `#[tokio::main]` sets up the executor; use `tokio::select!`, `tokio::spawn`, and bounded `mpsc` channels for backpressure.
+
+## Avoiding Common Pitfalls
+
+Never hold a `std::sync::MutexGuard` across an `.await`, and offload CPU-heavy work via `tokio::task::spawn_blocking` or `rayon`.
