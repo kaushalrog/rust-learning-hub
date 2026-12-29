@@ -25,3 +25,13 @@ rustup component add clippy rustfmt rust-analyzer
 ## Project Layout
 
 Standard layout separates library logic (`src/lib.rs`) from thin binary entry points (`src/main.rs`), integration tests (`tests/`), benchmarks (`benches/`), and runnable demos (`examples/`).
+
+## Cargo Workspaces
+
+A workspace lets multiple crates share a single `Cargo.lock` and `target/` directory:
+
+```toml
+[workspace]
+members = ["crates/core", "crates/cli", "crates/server"]
+resolver = "2"
+```
