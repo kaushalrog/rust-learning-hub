@@ -11,3 +11,7 @@ Heap allocation with single ownership; useful for recursive types and trait obje
 ## Cell<T> & RefCell<T>
 
 Interior mutability checked at runtime (`RefCell`) or copy-based (`Cell`) for single-threaded graphs and caches.
+
+## Cow<'a, T>
+
+Clone-on-Write avoids allocating when borrowing suffices, cloning only on mutation.
