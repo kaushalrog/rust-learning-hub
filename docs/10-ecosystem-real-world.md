@@ -15,3 +15,7 @@
 ## Parallelism & Performance
 
 `rayon` (data parallelism), `crossbeam` (channels & lock-free structures), `parking_lot` (fast mutexes).
+
+## Interop & Targets
+
+`PyO3` for Python native extensions, `wasm-bindgen` for WebAssembly, `embassy` for async embedded.
