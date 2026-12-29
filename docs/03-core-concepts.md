@@ -16,3 +16,7 @@ Bindings are immutable by default. Use `mut` for in-place mutation, or re-declar
 1. Each value has a single owner.
 2. There can only be one owner at a time.
 3. When the owner goes out of scope, the value is dropped.
+
+## Move vs Copy
+
+Stack-only trivially copyable types (`i32`, `bool`, `f64`, `char`) implement `Copy`. Heap-owning types (`String`, `Vec<T>`) **move** by default; use `.clone()` only when an explicit deep copy is needed.
