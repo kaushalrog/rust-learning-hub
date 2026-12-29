@@ -10,3 +10,9 @@ Bindings are immutable by default. Use `mut` for in-place mutation, or re-declar
 - Floats: `f32`, `f64`
 - `bool`, `char` (4-byte Unicode scalar value)
 - Tuples `(i32, &str)` and fixed arrays `[u8; 4]`
+
+## The Three Ownership Rules
+
+1. Each value has a single owner.
+2. There can only be one owner at a time.
+3. When the owner goes out of scope, the value is dropped.
