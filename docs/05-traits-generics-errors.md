@@ -12,3 +12,7 @@ Traits define shared behavior. Bound generics with `T: Display + Clone` or `wher
 
 - **Static (`impl Trait` / `<T: Trait>`):** Inlined, fastest, homogeneous collections.
 - **Dynamic (`Box<dyn Trait>` / `&dyn Trait`):** Vtable lookup, heterogeneous collections, smaller code size.
+
+## Result<T, E> and the ? Operator
+
+Propagate recoverable errors cleanly with `?`, converting error types automatically via `From`.
