@@ -3,3 +3,12 @@
 ## The Core Promise
 
 Rust delivers **memory safety, thread safety, and C/C++-class performance** without a garbage collector or runtime VM. The compiler enforces ownership and aliasing rules at compile time so entire classes of bugs vanish before deployment.
+
+## Memory Safety Without a Garbage Collector
+
+Languages historically forced a choice:
+
+- **Manual memory (C/C++):** Fast and predictable, but prone to use-after-free, double-free, buffer overflows, and dangling pointers.
+- **Garbage-collected (Java, Go, Python, JS):** Safe memory management, but unpredictable GC pauses and higher memory overhead.
+
+Rust uses **ownership + borrowing + RAII** checked at compile time: zero GC pauses, deterministic `Drop`, minimal memory footprint.
