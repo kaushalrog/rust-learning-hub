@@ -13,3 +13,11 @@ Use `HashMap` for O(1) average lookup and `BTreeMap` when sorted key iteration o
 - `Fn`: borrows environment immutably
 - `FnMut`: borrows environment mutably
 - `FnOnce`: consumes captured values (can be called once)
+
+## Iterator Pipelines
+
+Iterators are lazy until consumed by `.collect()`, `.sum()`, `.fold()`, or `for`:
+
+```rust
+let total: i32 = nums.iter().filter(|&&x| x % 2 == 0).map(|&x| x * 3).sum();
+```
