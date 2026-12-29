@@ -21,3 +21,7 @@ Iterators are lazy until consumed by `.collect()`, `.sum()`, `.fold()`, or `for`
 ```rust
 let total: i32 = nums.iter().filter(|&&x| x % 2 == 0).map(|&x| x * 3).sum();
 ```
+
+## Common Adapters
+
+Master `.map()`, `.filter()`, `.filter_map()`, `.flat_map()`, `.enumerate()`, `.zip()`, `.windows()`, `.chunks()`, and `.fold()`.
