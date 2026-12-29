@@ -16,3 +16,8 @@ Traits define shared behavior. Bound generics with `T: Display + Clone` or `wher
 ## Result<T, E> and the ? Operator
 
 Propagate recoverable errors cleanly with `?`, converting error types automatically via `From`.
+
+## thiserror vs anyhow
+
+- Use **`thiserror`** in libraries to expose structured, matchable error enums.
+- Use **`anyhow`** in applications/CLIs for ergonomic context chains (`.context("loading config")?`).
