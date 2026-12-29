@@ -3,3 +3,7 @@
 ## Box<T>
 
 Heap allocation with single ownership; useful for recursive types and trait objects.
+
+## Rc<T> vs Arc<T>
+
+`Rc<T>` is single-threaded reference counting; `Arc<T>` is atomic and thread-safe. Pair with `Weak<T>` to break cycles.
