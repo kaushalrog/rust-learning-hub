@@ -7,3 +7,7 @@ Heap allocation with single ownership; useful for recursive types and trait obje
 ## Rc<T> vs Arc<T>
 
 `Rc<T>` is single-threaded reference counting; `Arc<T>` is atomic and thread-safe. Pair with `Weak<T>` to break cycles.
+
+## Cell<T> & RefCell<T>
+
+Interior mutability checked at runtime (`RefCell`) or copy-based (`Cell`) for single-threaded graphs and caches.
