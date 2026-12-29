@@ -30,3 +30,11 @@ Iterators, closures, generics, and `async`/`await` compile down to tight machine
 | Concurrency Safety | Compile-time | Manual | Runtime/Race detector | GIL / async |
 | Binary Size | Small | Small | Medium | Interpreter |
 | Learning Curve | Steep upfront | Very steep | Gentle | Gentle |
+
+## When to Use Rust
+
+- High-throughput APIs, proxies, and microservices
+- CLIs and developer tooling (e.g., `ripgrep`, `fd`, `uv`, `ruff`)
+- Databases, storage engines, and distributed systems
+- Embedded firmware and OS components
+- WebAssembly modules and native extensions for Python/Node.js
