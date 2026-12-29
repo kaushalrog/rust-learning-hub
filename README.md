@@ -9,3 +9,20 @@ A complete, private self-study repository covering **why Rust exists**, **core l
 - Follow a realistic **30-day study plan** (60–90 minutes/day)
 - Build 5 practical capstone projects
 - Keep a quick-reference cheatsheet handy
+
+## Repository Structure
+
+```text
+.
+├── README.md
+├── Cargo.toml
+├── src/
+│   └── lib.rs
+├── docs/                # Deep-dive guides (Why Rust -> Production)
+├── planner/
+│   ├── 30-day-planner.md
+│   └── days/            # Day 01 to Day 30 lesson sheets
+├── examples/            # Small, focused Rust source files
+├── projects/            # 5 guided capstone project specs
+└── quizzes/             # Topic-by-topic self-check questions
+```
