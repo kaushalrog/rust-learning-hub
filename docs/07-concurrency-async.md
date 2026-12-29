@@ -16,3 +16,7 @@ Combine atomic reference counting (`Arc`) with mutual exclusion (`Mutex` or `RwL
 
 - `Send`: safe to move across thread boundaries.
 - `Sync`: safe to share `&T` across threads concurrently.
+
+## async/await & Tokio
+
+Async tasks multiplex thousands of I/O-bound operations on a few OS threads. `#[tokio::main]` sets up the executor; use `tokio::select!`, `tokio::spawn`, and bounded `mpsc` channels for backpressure.
