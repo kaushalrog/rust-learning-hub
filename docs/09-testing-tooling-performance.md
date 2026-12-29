@@ -7,3 +7,7 @@ Unit tests live in `#[cfg(test)] mod tests`, integration tests in `tests/*.rs`, 
 ## Linting & Formatting
 
 Run `cargo fmt --check` and `cargo clippy --all-targets -- -D warnings` in CI.
+
+## Benchmarking & Profiling
+
+Use `criterion` for microbenchmarks, `cargo flamegraph` for CPU hotspots, and `std::hint::black_box` to avoid dead-code elimination.
