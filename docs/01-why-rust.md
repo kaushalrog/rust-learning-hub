@@ -16,3 +16,7 @@ Rust uses **ownership + borrowing + RAII** checked at compile time: zero GC paus
 ## Zero-Cost Abstractions
 
 Iterators, closures, generics, and `async`/`await` compile down to tight machine code (monomorphization + inlining) that matches hand-written loops.
+
+## Fearless Concurrency
+
+`Send` and `Sync` marker traits plus the borrow checker turn data races into **compile errors** instead of rare production heisenbugs.
