@@ -20,3 +20,13 @@ Iterators, closures, generics, and `async`/`await` compile down to tight machine
 ## Fearless Concurrency
 
 `Send` and `Sync` marker traits plus the borrow checker turn data races into **compile errors** instead of rare production heisenbugs.
+
+## Rust vs Other Languages
+
+| Feature | Rust | C++ | Go | Python |
+|---|---|---|---|---|
+| Memory Safety | Compile-time | Manual | GC | GC |
+| Runtime Overhead | Minimal | Minimal | Small GC | High VM |
+| Concurrency Safety | Compile-time | Manual | Runtime/Race detector | GIL / async |
+| Binary Size | Small | Small | Medium | Interpreter |
+| Learning Curve | Steep upfront | Very steep | Gentle | Gentle |
