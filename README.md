@@ -26,3 +26,19 @@ A complete, private self-study repository covering **why Rust exists**, **core l
 ├── projects/            # 5 guided capstone project specs
 └── quizzes/             # Topic-by-topic self-check questions
 ```
+
+## Quick Start
+
+```bash
+# Install Rust via rustup
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+
+# Verify toolchain
+rustc --version && cargo --version
+
+# Run library tests
+cargo test
+
+# Run a specific example
+cargo run --example day01_hello
+```
