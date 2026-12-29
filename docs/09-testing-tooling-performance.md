@@ -3,3 +3,7 @@
 ## Unit, Integration & Doc Tests
 
 Unit tests live in `#[cfg(test)] mod tests`, integration tests in `tests/*.rs`, and doc tests run directly inside `///` code blocks.
+
+## Linting & Formatting
+
+Run `cargo fmt --check` and `cargo clippy --all-targets -- -D warnings` in CI.
