@@ -21,3 +21,7 @@ Propagate recoverable errors cleanly with `?`, converting error types automatica
 
 - Use **`thiserror`** in libraries to expose structured, matchable error enums.
 - Use **`anyhow`** in applications/CLIs for ergonomic context chains (`.context("loading config")?`).
+
+## Panic Discipline
+
+Reserve `panic!`, `.unwrap()`, and `.expect()` for unrecoverable invariants and tests — never for untrusted user input or network errors.
