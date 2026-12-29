@@ -42,3 +42,10 @@ cargo test
 # Run a specific example
 cargo run --example day01_hello
 ```
+
+## Reading Guide
+
+1. Start with [docs/01-why-rust.md](docs/01-why-rust.md) to build intuition for Rust's trade-offs.
+2. Follow [planner/30-day-planner.md](planner/30-day-planner.md) day by day.
+3. Keep [docs/11-cheatsheet.md](docs/11-cheatsheet.md) open while coding.
+4. Pick at least one project from [projects/](projects/) after Day 15 and one after Day 25.
