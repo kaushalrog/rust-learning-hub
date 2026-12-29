@@ -1,0 +1,29 @@
+[package]
+name = "rust-learning-hub"
+version = "0.1.0"
+edition = "2021"
+description = "Comprehensive Rust learning guide, 30-day planner, and runnable examples"
+
+[[example]]
+name = "day01_hello"
+path = "examples/day01_hello.rs"
+
+[[example]]
+name = "day04_ownership"
+path = "examples/day04_ownership.rs"
+
+[[example]]
+name = "day08_enums"
+path = "examples/day08_enums.rs"
+
+[[example]]
+name = "day12_traits"
+path = "examples/day12_traits.rs"
+
+[[example]]
+name = "day16_iterators"
+path = "examples/day16_iterators.rs"
+
+[[example]]
+name = "day21_threads"
+path = "examples/day21_threads.rs"
