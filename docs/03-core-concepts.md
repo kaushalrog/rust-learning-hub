@@ -28,3 +28,7 @@ At any point in a scope, you may have **either**:
 - Exactly one mutable reference (`&mut T`).
 
 References must always remain valid (no dangling pointers).
+
+## Slices
+
+Slices (`&str`, `&[T]`) are fat pointers `(ptr, len)` that borrow a contiguous view without allocating.
