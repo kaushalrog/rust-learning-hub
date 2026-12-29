@@ -3,3 +3,7 @@
 ## Vec<T> & String
 
 `Vec<T>` is a growable contiguous buffer; `String` is a UTF-8 `Vec<u8>`. Pre-allocate with `with_capacity` when sizes are known.
+
+## HashMap & BTreeMap
+
+Use `HashMap` for O(1) average lookup and `BTreeMap` when sorted key iteration or range queries matter. Learn the `.entry(k).or_insert(...)` API.
