@@ -8,3 +8,16 @@
 rustup update stable
 rustup component add clippy rustfmt rust-analyzer
 ```
+
+## Cargo Essentials
+
+| Command | Purpose |
+|---|---|
+| `cargo new app` | Create binary crate |
+| `cargo new --lib lib` | Create library crate |
+| `cargo check` | Fast type & borrow check without linking |
+| `cargo build --release` | Optimized production binary |
+| `cargo test` | Run unit, integration, and doc tests |
+| `cargo clippy` | Lint for idiomatic Rust |
+| `cargo fmt` | Auto-format with `rustfmt` |
+| `cargo doc --open` | Build and open local API docs |
