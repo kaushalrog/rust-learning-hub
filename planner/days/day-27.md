@@ -6,3 +6,15 @@
 ## Focus
 
 Flamegraphs, allocations, `criterion`, release profile tuning.
+
+## Hands-on Exercise
+
+Eliminate unnecessary clones in a hot path and benchmark before/after.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
