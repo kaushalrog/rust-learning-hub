@@ -6,3 +6,15 @@
 ## Focus
 
 Review ownership, borrowing, slices, and Cargo workflow.
+
+## Hands-on Exercise
+
+Build a word & line counter CLI (mini `wc`) reading stdin.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
