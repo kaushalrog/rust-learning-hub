@@ -1,0 +1,5 @@
+# Project: Concurrent File Downloader
+
+**Target Phase:** Week 4+
+
+Async downloader with bounded concurrency, retries with backoff, progress bars, and checksum verification.
