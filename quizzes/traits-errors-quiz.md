@@ -13,3 +13,6 @@ Answer each question before checking the docs.
 
 4. When is `unwrap()` acceptable?
    - _Your answer:_
+
+5. What is a trait object's vtable?
+   - _Your answer:_
