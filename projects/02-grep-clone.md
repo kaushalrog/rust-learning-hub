@@ -3,3 +3,6 @@
 **Target Phase:** Week 3
 
 Fast recursive text search tool supporting regex or substring matching, case-insensitivity, and line numbers.
+
+## Milestones
+
