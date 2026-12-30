@@ -17,3 +17,5 @@ Quick definitions of terms you'll encounter often.
 - **RAII:** Resource Acquisition Is Initialization — resources are freed automatically via `Drop`.
 
 - **Zero-Cost Abstraction:** High-level syntax that compiles to code as fast as hand-written low-level code.
+
+- **Interior Mutability:** Mutating data behind an immutable reference using `Cell`/`RefCell`/`Mutex`.
