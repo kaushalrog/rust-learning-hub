@@ -29,3 +29,4 @@ Target pace: **60–90 minutes/day** (20 min reading, 40–60 min coding, 10 min
 | Day 23 | Week 4: Concurrency & Production | Shared State & Sync | [day-23.md](days/day-23.md) | [ ] |
 | Day 24 | Week 4: Concurrency & Production | Async/Await Foundations | [day-24.md](days/day-24.md) | [ ] |
 | Day 25 | Week 4: Concurrency & Production | HTTP APIs with axum | [day-25.md](days/day-25.md) | [ ] |
+| Day 26 | Week 4: Concurrency & Production | Observability & Logging | [day-26.md](days/day-26.md) | [ ] |
