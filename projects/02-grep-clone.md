@@ -8,3 +8,4 @@ Fast recursive text search tool supporting regex or substring matching, case-ins
 
 - [ ] Stream lines with `BufReader`
 - [ ] Skip binary files safely
+- [ ] Highlight matching substrings
