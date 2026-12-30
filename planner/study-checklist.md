@@ -12,3 +12,4 @@ Granular skill checkpoints to track mastery across all 30 days.
 - [ ] Avoid simultaneous `&T` and `&mut T`
 - [ ] Know when to accept `&str` instead of `String`
 - [ ] Slice arrays and strings safely
+- [ ] Build structs with clean `impl` blocks
