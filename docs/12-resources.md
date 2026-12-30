@@ -25,3 +25,5 @@ High-signal books, docs, videos, and practice sites.
 ## Intermediate & Production
 
 - *Rust for Rustaceans* by Jon Gjengset
+
+- *Zero To Production In Rust* by Luca Palmieri
