@@ -1,3 +1,7 @@
 # Curated Rust Resources
 
 High-signal books, docs, videos, and practice sites.
+
+## Official Books
+
+- *The Rust Programming Language* (The Book) — https://doc.rust-lang.org/book/
