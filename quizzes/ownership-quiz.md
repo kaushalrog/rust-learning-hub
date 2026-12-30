@@ -13,3 +13,6 @@ Answer each question before checking the docs.
 
 4. What is the difference between `move` and `Copy`?
    - _Your answer:_
+
+5. How does `Drop` work when a variable leaves scope?
+   - _Your answer:_
