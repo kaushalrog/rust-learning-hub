@@ -6,3 +6,4 @@ Async downloader with bounded concurrency, retries with backoff, progress bars, 
 
 ## Milestones
 
+- [ ] Limit in-flight requests using a `Semaphore`
