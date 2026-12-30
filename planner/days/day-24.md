@@ -6,3 +6,15 @@
 ## Focus
 
 `Future`, polling, Tokio runtime, `tokio::spawn`, `join!`, `select!`.
+
+## Hands-on Exercise
+
+Fetch 5 URLs concurrently and report status + latency.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
