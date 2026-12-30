@@ -6,3 +6,15 @@
 ## Focus
 
 Consolidate I/O, iterators, errors, and tests.
+
+## Hands-on Exercise
+
+Build a mini `grep` with case-insensitive flag and line numbers.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
