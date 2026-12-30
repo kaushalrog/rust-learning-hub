@@ -7,3 +7,4 @@ Production-style `axum` API with typed errors, tracing logs, graceful shutdown, 
 ## Milestones
 
 - [ ] Expose CRUD endpoints under `/v1/todos`
+- [ ] Validate payloads with typed extractors
