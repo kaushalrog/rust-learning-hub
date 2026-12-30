@@ -9,3 +9,4 @@ Bitcask-inspired persistent key-value store with an in-memory index and log comp
 - [ ] Define binary/JSON log record format
 - [ ] Support `set`, `get`, `rm` commands
 - [ ] Rebuild index on startup from log
+- [ ] Implement compaction to reclaim stale keys
