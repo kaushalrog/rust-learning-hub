@@ -6,3 +6,15 @@
 ## Focus
 
 `Arc<Mutex<T>>`, `RwLock`, atomics, `Send`/`Sync`, deadlock avoidance.
+
+## Hands-on Exercise
+
+Build a thread-safe hit counter and LRU-lite cache.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
