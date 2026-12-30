@@ -7,3 +7,5 @@ High-signal books, docs, videos, and practice sites.
 - *The Rust Programming Language* (The Book) — https://doc.rust-lang.org/book/
 
 - *Rust by Example* — https://doc.rust-lang.org/rust-by-example/
+
+- *The Cargo Book* — https://doc.rust-lang.org/cargo/
