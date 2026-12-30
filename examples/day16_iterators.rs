@@ -21,3 +21,10 @@ impl Iterator for Fibonacci {
     }
 }
 
+fn main() {
+    let even_fibs: Vec<u64> = Fibonacci::new()
+        .take(12)
+        .filter(|n| n % 2 == 0)
+        .collect();
+    println!("even fibs: {even_fibs:?}");
+}
