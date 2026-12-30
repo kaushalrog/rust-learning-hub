@@ -11,3 +11,4 @@ Granular skill checkpoints to track mastery across all 30 days.
 - [ ] Pass `&T` instead of moving owned values
 - [ ] Avoid simultaneous `&T` and `&mut T`
 - [ ] Know when to accept `&str` instead of `String`
+- [ ] Slice arrays and strings safely
