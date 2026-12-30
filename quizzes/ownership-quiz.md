@@ -4,3 +4,6 @@ Answer each question before checking the docs.
 
 1. What happens when you pass a `String` by value to a function?
    - _Your answer:_
+
+2. Can you hold two `&mut T` references to the same value at the same time?
+   - _Your answer:_
