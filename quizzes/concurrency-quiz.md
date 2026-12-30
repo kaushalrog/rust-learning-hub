@@ -10,3 +10,6 @@ Answer each question before checking the docs.
 
 3. When should you prefer `rayon` over `tokio`?
    - _Your answer:_
+
+4. How do bounded channels create backpressure?
+   - _Your answer:_
