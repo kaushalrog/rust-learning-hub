@@ -7,3 +7,4 @@ Granular skill checkpoints to track mastery across all 30 days.
 - [ ] Write pure functions with expression returns
 - [ ] Use `loop` with `break value`
 - [ ] Trace ownership moves without guessing
+- [ ] Distinguish `Copy` from `Clone`
