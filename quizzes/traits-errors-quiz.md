@@ -10,3 +10,6 @@ Answer each question before checking the docs.
 
 3. Why use `thiserror` for libraries and `anyhow` for binaries?
    - _Your answer:_
+
+4. When is `unwrap()` acceptable?
+   - _Your answer:_
