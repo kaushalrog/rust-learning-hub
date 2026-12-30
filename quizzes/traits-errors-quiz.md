@@ -7,3 +7,6 @@ Answer each question before checking the docs.
 
 2. What does the `?` operator desugar to?
    - _Your answer:_
+
+3. Why use `thiserror` for libraries and `anyhow` for binaries?
+   - _Your answer:_
