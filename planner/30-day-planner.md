@@ -25,3 +25,4 @@ Target pace: **60–90 minutes/day** (20 min reading, 40–60 min coding, 10 min
 | Day 19 | Week 3: Idiomatic Rust | File I/O & Serialization | [day-19.md](days/day-19.md) | [ ] |
 | Day 20 | Week 3: Idiomatic Rust | CLI Design with clap | [day-20.md](days/day-20.md) | [ ] |
 | Day 21 | Week 3: Idiomatic Rust | Week 3 Review & grep Clone | [day-21.md](days/day-21.md) | [ ] |
+| Day 22 | Week 4: Concurrency & Production | Threads & Channels | [day-22.md](days/day-22.md) | [ ] |
