@@ -1,0 +1,8 @@
+# Day 20: CLI Design with clap
+
+**Phase:** Week 3: Idiomatic Rust
+**Estimated time:** 60–90 minutes
+
+## Focus
+
+Subcommands, flags, env vars, help output, exit codes.
