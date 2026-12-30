@@ -6,3 +6,15 @@
 ## Focus
 
 Combine structs, enums, modules, traits, and error handling.
+
+## Hands-on Exercise
+
+Build a CLI expense tracker saving entries to a text/CSV file.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
