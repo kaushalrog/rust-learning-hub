@@ -5,3 +5,5 @@ High-signal books, docs, videos, and practice sites.
 ## Official Books
 
 - *The Rust Programming Language* (The Book) — https://doc.rust-lang.org/book/
+
+- *Rust by Example* — https://doc.rust-lang.org/rust-by-example/
