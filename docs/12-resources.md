@@ -20,3 +20,8 @@ High-signal books, docs, videos, and practice sites.
 - *Exercism Rust Track* — https://exercism.org/tracks/rust
 
 - *100 Exercises to Learn Rust* — https://rust-exercises.com/
+
+
+## Intermediate & Production
+
+- *Rust for Rustaceans* by Jon Gjengset
