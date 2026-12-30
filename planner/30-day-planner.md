@@ -15,3 +15,4 @@ Target pace: **60–90 minutes/day** (20 min reading, 40–60 min coding, 10 min
 | Day 09 | Week 2: Data & Abstraction | Enums & Option<T> | [day-09.md](days/day-09.md) | [ ] |
 | Day 10 | Week 2: Data & Abstraction | Modules, Crates & Visibility | [day-10.md](days/day-10.md) | [ ] |
 | Day 11 | Week 2: Data & Abstraction | Error Handling with Result | [day-11.md](days/day-11.md) | [ ] |
+| Day 12 | Week 2: Data & Abstraction | Generics & Traits | [day-12.md](days/day-12.md) | [ ] |
