@@ -32,3 +32,4 @@ Target pace: **60–90 minutes/day** (20 min reading, 40–60 min coding, 10 min
 | Day 26 | Week 4: Concurrency & Production | Observability & Logging | [day-26.md](days/day-26.md) | [ ] |
 | Day 27 | Week 4: Concurrency & Production | Performance & Profiling | [day-27.md](days/day-27.md) | [ ] |
 | Day 28 | Week 4: Concurrency & Production | Unsafe & FFI Overview | [day-28.md](days/day-28.md) | [ ] |
+| Day 29 | Week 4: Concurrency & Production | Capstone Build Day | [day-29.md](days/day-29.md) | [ ] |
