@@ -7,3 +7,4 @@ Bitcask-inspired persistent key-value store with an in-memory index and log comp
 ## Milestones
 
 - [ ] Define binary/JSON log record format
+- [ ] Support `set`, `get`, `rm` commands
