@@ -6,3 +6,15 @@
 ## Focus
 
 Immutable `&T`, mutable `&mut T`, aliasing XOR mutability, NLL.
+
+## Hands-on Exercise
+
+Fix 5 intentional borrow-checker errors using borrows instead of `.clone()`.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
