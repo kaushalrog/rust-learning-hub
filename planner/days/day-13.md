@@ -6,3 +6,15 @@
 ## Focus
 
 Lifetime annotations, elision rules, struct lifetimes, `'static`.
+
+## Hands-on Exercise
+
+Write a `ConfigParser<'a>` borrowing slices directly from input text.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
