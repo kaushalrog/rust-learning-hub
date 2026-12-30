@@ -9,3 +9,5 @@ Quick definitions of terms you'll encounter often.
 - **Monomorphization:** Generating specialized machine code for each concrete generic type.
 
 - **Trait:** An interface defining shared behavior across types.
+
+- **Lifetime:** A compile-time label describing how long a reference stays valid.
