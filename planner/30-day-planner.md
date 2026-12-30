@@ -5,3 +5,4 @@ Target pace: **60–90 minutes/day** (20 min reading, 40–60 min coding, 10 min
 | Day | Week | Topic | Daily Sheet | Status |
 |---|---|---|---|---|
 | Day 01 | Week 1: Foundations | Rust Setup & First Program | [day-01.md](days/day-01.md) | [ ] |
+| Day 02 | Week 1: Foundations | Variables, Types & Functions | [day-02.md](days/day-02.md) | [ ] |
