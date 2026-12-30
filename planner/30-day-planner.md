@@ -17,3 +17,4 @@ Target pace: **60–90 minutes/day** (20 min reading, 40–60 min coding, 10 min
 | Day 11 | Week 2: Data & Abstraction | Error Handling with Result | [day-11.md](days/day-11.md) | [ ] |
 | Day 12 | Week 2: Data & Abstraction | Generics & Traits | [day-12.md](days/day-12.md) | [ ] |
 | Day 13 | Week 2: Data & Abstraction | Lifetimes in Practice | [day-13.md](days/day-13.md) | [ ] |
+| Day 14 | Week 2: Data & Abstraction | Week 2 Review & Expense Tracker | [day-14.md](days/day-14.md) | [ ] |
