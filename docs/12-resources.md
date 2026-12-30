@@ -29,3 +29,5 @@ High-signal books, docs, videos, and practice sites.
 - *Zero To Production In Rust* by Luca Palmieri
 
 - *Command Line Applications in Rust* — https://rust-cli.github.io/book/
+
+- *Tokio Tutorial* — https://tokio.rs/tokio/tutorial
