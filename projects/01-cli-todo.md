@@ -6,3 +6,4 @@ Build a persistent CLI todo app with `add`, `list`, `done`, `delete`, and JSON s
 
 ## Milestones
 
+- [ ] Support priority levels via an enum
