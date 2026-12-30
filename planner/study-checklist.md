@@ -6,3 +6,4 @@ Granular skill checkpoints to track mastery across all 30 days.
 - [ ] Explain why Rust has no garbage collector
 - [ ] Write pure functions with expression returns
 - [ ] Use `loop` with `break value`
+- [ ] Trace ownership moves without guessing
