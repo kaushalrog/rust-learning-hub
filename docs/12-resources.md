@@ -16,3 +16,5 @@ High-signal books, docs, videos, and practice sites.
 ## Practice & Exercises
 
 - *Rustlings* — https://github.com/rust-lang/rustlings
+
+- *Exercism Rust Track* — https://exercism.org/tracks/rust
