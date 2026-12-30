@@ -18,3 +18,7 @@
 - Shorten borrow scopes with inner blocks `{ ... }`.
 - Return owned values instead of references to locals.
 - Split large structs into smaller borrowed fields.
+
+## Essential Derives
+
+`#[derive(Debug, Clone, PartialEq, Eq, Hash, Default, Serialize, Deserialize)]`
