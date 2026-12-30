@@ -14,3 +14,4 @@ Granular skill checkpoints to track mastery across all 30 days.
 - [ ] Slice arrays and strings safely
 - [ ] Build structs with clean `impl` blocks
 - [ ] Design enums to make invalid states unrepresentable
+- [ ] Replace null checks with `Option<T>`
