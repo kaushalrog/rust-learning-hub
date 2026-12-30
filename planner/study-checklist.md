@@ -8,3 +8,4 @@ Granular skill checkpoints to track mastery across all 30 days.
 - [ ] Use `loop` with `break value`
 - [ ] Trace ownership moves without guessing
 - [ ] Distinguish `Copy` from `Clone`
+- [ ] Pass `&T` instead of moving owned values
