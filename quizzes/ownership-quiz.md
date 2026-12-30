@@ -7,3 +7,6 @@ Answer each question before checking the docs.
 
 2. Can you hold two `&mut T` references to the same value at the same time?
    - _Your answer:_
+
+3. Why is `&str` preferred over `&String` in function signatures?
+   - _Your answer:_
