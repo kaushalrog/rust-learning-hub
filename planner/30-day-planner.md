@@ -8,3 +8,4 @@ Target pace: **60–90 minutes/day** (20 min reading, 40–60 min coding, 10 min
 | Day 02 | Week 1: Foundations | Variables, Types & Functions | [day-02.md](days/day-02.md) | [ ] |
 | Day 03 | Week 1: Foundations | Control Flow & Loops | [day-03.md](days/day-03.md) | [ ] |
 | Day 04 | Week 1: Foundations | Ownership & Moves | [day-04.md](days/day-04.md) | [ ] |
+| Day 05 | Week 1: Foundations | Borrowing & References | [day-05.md](days/day-05.md) | [ ] |
