@@ -13,3 +13,6 @@ Answer each question before checking the docs.
 
 4. How do bounded channels create backpressure?
    - _Your answer:_
+
+5. What is the difference between `Arc` and `Rc`?
+   - _Your answer:_
