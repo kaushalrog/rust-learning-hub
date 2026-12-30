@@ -15,3 +15,5 @@ Quick definitions of terms you'll encounter often.
 - **Slice:** A fat pointer (`ptr`, `len`) borrowing a contiguous sequence of elements.
 
 - **RAII:** Resource Acquisition Is Initialization — resources are freed automatically via `Drop`.
+
+- **Zero-Cost Abstraction:** High-level syntax that compiles to code as fast as hand-written low-level code.
