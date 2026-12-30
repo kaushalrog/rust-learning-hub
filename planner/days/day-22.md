@@ -6,3 +6,15 @@
 ## Focus
 
 `std::thread`, `move`, `mpsc`, scoped threads (`thread::scope`).
+
+## Hands-on Exercise
+
+Split a word-counting job across N worker threads and merge results.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
