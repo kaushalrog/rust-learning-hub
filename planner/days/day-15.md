@@ -6,3 +6,15 @@
 ## Focus
 
 `Vec<T>`, `HashMap`, `BTreeMap`, `HashSet`, entry API.
+
+## Hands-on Exercise
+
+Build an in-memory inverted word index from multiple sentences.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
