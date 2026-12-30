@@ -6,3 +6,15 @@
 ## Focus
 
 Subcommands, flags, env vars, help output, exit codes.
+
+## Hands-on Exercise
+
+Add `add`, `list`, `summary`, and `export` subcommands with `clap`.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
