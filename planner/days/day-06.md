@@ -6,3 +6,15 @@
 ## Focus
 
 `&str` vs `String`, `&[T]`, UTF-8 indexing safety, slicing.
+
+## Hands-on Exercise
+
+Write `first_word(s: &str) -> &str` handling leading/trailing spaces.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
