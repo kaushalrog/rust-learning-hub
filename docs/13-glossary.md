@@ -11,3 +11,5 @@ Quick definitions of terms you'll encounter often.
 - **Trait:** An interface defining shared behavior across types.
 
 - **Lifetime:** A compile-time label describing how long a reference stays valid.
+
+- **Slice:** A fat pointer (`ptr`, `len`) borrowing a contiguous sequence of elements.
