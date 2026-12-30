@@ -6,3 +6,15 @@
 ## Focus
 
 Generic functions/structs, trait definitions, default impls, trait bounds.
+
+## Hands-on Exercise
+
+Write a `Summarize` trait implemented for 3 domain types.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
