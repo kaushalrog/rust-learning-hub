@@ -10,3 +10,6 @@ Answer each question before checking the docs.
 
 3. Why is `&str` preferred over `&String` in function signatures?
    - _Your answer:_
+
+4. What is the difference between `move` and `Copy`?
+   - _Your answer:_
