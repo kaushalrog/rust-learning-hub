@@ -9,3 +9,5 @@ High-signal books, docs, videos, and practice sites.
 - *Rust by Example* — https://doc.rust-lang.org/rust-by-example/
 
 - *The Cargo Book* — https://doc.rust-lang.org/cargo/
+
+- *The Rustonomicon* (Unsafe Rust) — https://doc.rust-lang.org/nomicon/
