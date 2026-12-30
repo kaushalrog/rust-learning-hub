@@ -20,3 +20,4 @@ Target pace: **60–90 minutes/day** (20 min reading, 40–60 min coding, 10 min
 | Day 14 | Week 2: Data & Abstraction | Week 2 Review & Expense Tracker | [day-14.md](days/day-14.md) | [ ] |
 | Day 15 | Week 3: Idiomatic Rust | Collections: Vec & HashMap | [day-15.md](days/day-15.md) | [ ] |
 | Day 16 | Week 3: Idiomatic Rust | Closures & Iterators | [day-16.md](days/day-16.md) | [ ] |
+| Day 17 | Week 3: Idiomatic Rust | Testing & Doc Tests | [day-17.md](days/day-17.md) | [ ] |
