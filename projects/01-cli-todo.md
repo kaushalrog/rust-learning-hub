@@ -1,0 +1,5 @@
+# Project: CLI Todo Manager
+
+**Target Phase:** Week 2–3
+
+Build a persistent CLI todo app with `add`, `list`, `done`, `delete`, and JSON storage.
