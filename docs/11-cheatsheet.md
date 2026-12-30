@@ -11,3 +11,10 @@
 - `res.map_err(MyErr::from)?`
 - `opt.ok_or(MyErr::Missing)?`
 - `let Some(x) = opt else { return; };`
+
+## Borrow Checker Fixes
+
+- Clone *only* when ownership must diverge.
+- Shorten borrow scopes with inner blocks `{ ... }`.
+- Return owned values instead of references to locals.
+- Split large structs into smaller borrowed fields.
