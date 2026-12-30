@@ -7,3 +7,5 @@ Quick definitions of terms you'll encounter often.
 - **Borrow Checker:** Compiler pass that verifies references follow aliasing and lifetime rules.
 
 - **Monomorphization:** Generating specialized machine code for each concrete generic type.
+
+- **Trait:** An interface defining shared behavior across types.
