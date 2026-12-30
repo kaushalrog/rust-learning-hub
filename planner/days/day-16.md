@@ -6,3 +6,15 @@
 ## Focus
 
 `Fn`/`FnMut`/`FnOnce`, lazy iterator pipelines, custom `Iterator`.
+
+## Hands-on Exercise
+
+Rewrite 3 imperative `for` loops as clean iterator chains.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
