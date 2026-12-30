@@ -5,3 +5,5 @@ Quick definitions of terms you'll encounter often.
 - **Crate:** The smallest compilation unit in Rust (binary or library).
 
 - **Borrow Checker:** Compiler pass that verifies references follow aliasing and lifetime rules.
+
+- **Monomorphization:** Generating specialized machine code for each concrete generic type.
