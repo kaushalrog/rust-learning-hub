@@ -5,3 +5,4 @@ Granular skill checkpoints to track mastery across all 30 days.
 - [ ] Understand stack vs heap memory layout
 - [ ] Explain why Rust has no garbage collector
 - [ ] Write pure functions with expression returns
+- [ ] Use `loop` with `break value`
