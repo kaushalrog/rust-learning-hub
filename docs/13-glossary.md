@@ -21,3 +21,5 @@ Quick definitions of terms you'll encounter often.
 - **Interior Mutability:** Mutating data behind an immutable reference using `Cell`/`RefCell`/`Mutex`.
 
 - **Fat Pointer:** A two-word pointer containing a data address plus metadata (length or vtable).
+
+- **Orphan Rule:** You can implement a trait for a type only if either the trait or type is local to your crate.
