@@ -11,3 +11,8 @@ High-signal books, docs, videos, and practice sites.
 - *The Cargo Book* — https://doc.rust-lang.org/cargo/
 
 - *The Rustonomicon* (Unsafe Rust) — https://doc.rust-lang.org/nomicon/
+
+
+## Practice & Exercises
+
+- *Rustlings* — https://github.com/rust-lang/rustlings
