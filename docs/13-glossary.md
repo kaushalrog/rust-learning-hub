@@ -19,3 +19,5 @@ Quick definitions of terms you'll encounter often.
 - **Zero-Cost Abstraction:** High-level syntax that compiles to code as fast as hand-written low-level code.
 
 - **Interior Mutability:** Mutating data behind an immutable reference using `Cell`/`RefCell`/`Mutex`.
+
+- **Fat Pointer:** A two-word pointer containing a data address plus metadata (length or vtable).
