@@ -10,3 +10,4 @@ Target pace: **60–90 minutes/day** (20 min reading, 40–60 min coding, 10 min
 | Day 04 | Week 1: Foundations | Ownership & Moves | [day-04.md](days/day-04.md) | [ ] |
 | Day 05 | Week 1: Foundations | Borrowing & References | [day-05.md](days/day-05.md) | [ ] |
 | Day 06 | Week 1: Foundations | Slices & Strings | [day-06.md](days/day-06.md) | [ ] |
+| Day 07 | Week 1: Foundations | Week 1 Review & Mini CLI | [day-07.md](days/day-07.md) | [ ] |
