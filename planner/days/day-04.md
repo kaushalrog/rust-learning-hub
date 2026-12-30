@@ -6,3 +6,15 @@
 ## Focus
 
 Stack vs heap, move semantics, `Copy`, `Clone`, and `Drop`.
+
+## Hands-on Exercise
+
+Trace ownership transfers across 5 functions without cloning.
+
+## Commands to Run
+
+```bash
+cargo check
+cargo test
+cargo clippy --all-targets
+```
