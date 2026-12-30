@@ -27,3 +27,5 @@ High-signal books, docs, videos, and practice sites.
 - *Rust for Rustaceans* by Jon Gjengset
 
 - *Zero To Production In Rust* by Luca Palmieri
+
+- *Command Line Applications in Rust* — https://rust-cli.github.io/book/
