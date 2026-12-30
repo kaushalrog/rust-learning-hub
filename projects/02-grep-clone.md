@@ -6,3 +6,4 @@ Fast recursive text search tool supporting regex or substring matching, case-ins
 
 ## Milestones
 
+- [ ] Stream lines with `BufReader`
